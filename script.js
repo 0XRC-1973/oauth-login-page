@@ -11,7 +11,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyAEW--qfA34gBvJ8j58_uijaYUNIZm_smA",
+    apiKey: "YOUR_API_KEY",
     authDomain: "workspace-auth-1a087.firebaseapp.com",
     projectId: "workspace-auth-1a087",
     storageBucket: "workspace-auth-1a087.firebasestorage.app",
